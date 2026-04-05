@@ -29,6 +29,8 @@
  <p>Flight status tracker - Check the current status of your flight.</p>
 <li><a href="https://opensky-network.org/">OpenSky</a></li>
  <p>The OpenSky Network is a non-profit community-based receiver network which has been continuously collecting air traffic surveillance data since 2013.</p>
+<li><a href="https://github.com/tg12/phantomtide">Phantom Tide</a></li>
+ <p>Phantom Tide is a cross-domain OSINT dashboard that correlates ships, aircraft, official notices, environmental signals, and satellite detections in one analyst view.</p>
 <li><a href="https://planefinder.net/">Plane Finder</a></li> 
  <p>Plane Finder has a global network of data feeds and radars that receive data broadcast directly from aircraft.</p>
 <li><a href="https://www.planespotters.net/">Plane Spotter</a></li>
