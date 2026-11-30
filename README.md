@@ -51,4 +51,5 @@
    <li><a href="https://www.fqaregister.service.gov.uk/browse#tabs=0">Fixed Quota Fishing Allocation Register</a></li>
    <li><a href="https://www.maersk.com/tracking/">Maersk Shipping Container Tracker</a></li>
    <li><a href="https://www.shipspotting.com/">Ship Spotting</a></li>
+   <li><a href="https://vesselhunter.io/vessels">Vessel Hunter</a></li>
  </ul>
